@@ -9,3 +9,5 @@
 ##### **Performance & Contribution Analysis:** Evaluate product YoY growth and benchmark against product averages; quantify each category's share of total revenue.
 ##### **Segmentation:** Group products by cost brackets and revenue tiers (`High-Performer`, `Mid-Range`, `Low-Performer`) and classify customers by lifespan and spend (`VIP`, `Regular`, `New`).
 ##### **Reusable Reporting Views:** Build SQL views (`dbo.product_report` and `dbo.report_customer`) that standardize KPIs such as lifespan, recency, Average Order Revenue/Value (AOR/AOV), and average monthly revenue/spend.
+
+### Data Structure Overview:
