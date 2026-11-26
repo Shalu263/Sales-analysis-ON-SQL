@@ -17,7 +17,7 @@
 
 ### 3. Executive Summary
 
-##### **Total Revenue & Volume:** Generated **$29,351,258** in total sales across **27,657 unique orders** and **60,404 units** sold (`60,379` valid order rows).
+##### *Total Revenue & Volume:* Generated **$29,351,258** in total sales across **27,657 unique orders** and **60,404 units** sold (`60,379` valid order rows).
  **2013 Inflection Point:** Annual revenue surged from **$7,075,088** in 2011 and **$5,842,231** in 2012 to **$16,344,878** in 2013 (**55.68%** of all-time sales), driven by **21,287 orders** and **17,427 active customers** (partial-year data appears at the edges in late Dec 2010 with `$43,419` and Jan 2014 with `$45,642`).
 ##### **Heavy Category Concentration:** **Bikes** account for **96.46%** (**$28,311,657**) of total revenue, far ahead of **Accessories** at **2.38%** (**$699,909**) and **Clothing** at **1.16%** (**$339,692**).
 ##### **Product Tier Distribution:** Among the 130 sold products, **66 are High-Performers** (`>$50,000`), **58 are Mid-Range** (`$10,000–$50,000`), and **6 are Low-Performers** (`<$10,000`), led by `Mountain-200` variants (~$1.29M–$1.37M each).
