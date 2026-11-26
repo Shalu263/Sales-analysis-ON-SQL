@@ -11,3 +11,6 @@
 ##### **Reusable Reporting Views:** Build SQL views (`dbo.product_report` and `dbo.report_customer`) that standardize KPIs such as lifespan, recency, Average Order Revenue/Value (AOR/AOV), and average monthly revenue/spend.
 
 ### Data Structure Overview:
+<p align="LEFT">
+  <img src="https://raw.githubusercontent.com/Shalu263/HEAVY-SQL-ANALYSIS-ON-SALES-DATA/615b8efb3d79bd4889bd62f72d084d8b33e63ef8/Screenshot%202026-11-26%20192311.png" alt="Sales Analysis Screenshot" width="450">
+</p>
